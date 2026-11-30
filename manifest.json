@@ -1,8 +1,8 @@
 {
   "id": "https://www.ebda4design.com/",
-  "name": "إبداع ديزاين - مكتبة أصول التصميم",
+  "name": "إبداع ديزاين",
   "short_name": "إبداع ديزاين",
-  "description": "مكتبة أصول التصميم والموارد الإبداعية وقوالب وموارد الجرافيك",
+  "description": "مكتبة تحميل أروع ملحقات تصميم الجرافيك ومونتاج وإخرج الإعلانات والفيديوهات مجانا",
   "start_url": "https://www.ebda4design.com/?utm_source=pwa",
   "scope": "https://www.ebda4design.com/",
   "display": "standalone",
